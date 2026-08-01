@@ -1,6 +1,6 @@
 # SO_Cali
 
-<img src="doc/Image/cover_img.png" alt="cover" width="800"/>
+![cover](https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/cover_img.png)
 
 SO calibration project.
 
