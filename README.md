@@ -17,6 +17,19 @@
 
 In teleoperated data collection and experiments for Embodied AI, physical pose misalignment (Calibration Gap) between the Leader and Follower arms is a major pain point that impacts policy generalization and motion mapping accuracy. This project provides lightweight, high-precision physical fixtures to **drastically reduce hardware calibration time, minimize leader-follower teleoperation mapping errors, and accelerate Embodied AI experiment workflows.**
 
+### Gallery
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/full1.png" width="32%" alt="full1">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/full2.png" width="32%" alt="full2">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/full3.png" width="32%" alt="full3">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/mdlshell.png" width="48%" alt="mdlshell">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/mdlshell%20v2.png" width="48%" alt="mdlshell v2">
+</p>
+
 ---
 
 ## 💡 Key Features
