@@ -1,7 +1,7 @@
 # SO_Cali: Calibration Jig for SO101 Robotic Arm
 
 <p align="center">
-  <img src="doc/Image/cover_img.png" width="85%" alt="SO_Cali Cover Image">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/cover_img.png" width="85%" alt="SO_Cali Cover Image">
 </p>
 
 <p align="center">
