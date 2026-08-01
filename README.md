@@ -30,6 +30,13 @@ In teleoperated data collection and experiments for Embodied AI, physical pose m
   <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/mdlshell%20v2.png" width="48%" alt="mdlshell v2">
 </p>
 
+### Demo Videos
+
+<p align="center">
+  <video src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Video/MAIN.mp4" width="48%" muted autoplay loop playsinline controls></video>
+  <video src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Video/shell1.mp4" width="48%" muted autoplay loop playsinline controls></video>
+</p>
+
 ---
 
 ## 💡 Key Features
