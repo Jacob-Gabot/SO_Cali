@@ -33,8 +33,8 @@ In teleoperated data collection and experiments for Embodied AI, physical pose m
 ### Demo Videos
 
 <p align="center">
-  <video src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Video/MAIN.mp4" width="48%" muted autoplay loop playsinline controls></video>
-  <video src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Video/shell1.mp4" width="48%" muted autoplay loop playsinline controls></video>
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/MAIN.gif" width="48%" alt="MAIN demo">
+  <img src="https://raw.githubusercontent.com/Jacob-Gabot/SO_Cali/main/doc/Image/shell1.gif" width="48%" alt="shell1 demo">
 </p>
 
 ---
